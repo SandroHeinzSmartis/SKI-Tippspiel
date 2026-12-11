@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:36:14.352Z",
+ "updated": "2026-12-11T06:03:03.178Z",
  "season": 2027,
  "races": [
   {
@@ -391,9 +391,17 @@
    "wm": false,
    "kind": "Women's Downhill",
    "venue": "W-DH-beaver-creek",
-   "status": "scheduled",
-   "podium": null,
-   "podiumNat": null
+   "status": "done",
+   "podium": [
+    "Nina Head Ortlieb",
+    "Romane Dynastar Miradoli",
+    "Ariane Head Raedler"
+   ],
+   "podiumNat": [
+    "AUT",
+    "FRA",
+    "AUT"
+   ]
   },
   {
    "id": "131602",
@@ -1868,14 +1876,14 @@
       "pts": 366
      },
      {
+      "name": "Emma Head Aicher",
+      "nat": "GER",
+      "pts": 262
+     },
+     {
       "name": "Camille Head Rast",
       "nat": "SUI",
       "pts": 254
-     },
-     {
-      "name": "Emma Head Aicher",
-      "nat": "GER",
-      "pts": 240
      },
      {
       "name": "Sara Head Hector",
@@ -1898,14 +1906,14 @@
       "pts": 174
      },
      {
+      "name": "Alice Head Robinson",
+      "nat": "NZL",
+      "pts": 142
+     },
+     {
       "name": "Anna Head Swenn Larsson",
       "nat": "SWE",
       "pts": 137
-     },
-     {
-      "name": "Alice Head Robinson",
-      "nat": "NZL",
-      "pts": 132
      },
      {
       "name": "Head Hurt A J",
@@ -1923,6 +1931,11 @@
       "pts": 106
      },
      {
+      "name": "Nina Head Ortlieb",
+      "nat": "AUT",
+      "pts": 100
+     },
+     {
       "name": "Lara Fischer Della Mea",
       "nat": "ITA",
       "pts": 97
@@ -1933,9 +1946,19 @@
       "pts": 86
      },
      {
+      "name": "Romane Dynastar Miradoli",
+      "nat": "FRA",
+      "pts": 80
+     },
+     {
       "name": "Marie Rossignol Lamure",
       "nat": "FRA",
       "pts": 69
+     },
+     {
+      "name": "Ariane Head Raedler",
+      "nat": "AUT",
+      "pts": 60
      },
      {
       "name": "Asja Salomon Zenere",
@@ -1968,6 +1991,16 @@
       "pts": 51
      },
      {
+      "name": "Janine Kaestle Schmitt",
+      "nat": "SUI",
+      "pts": 50
+     },
+     {
+      "name": "Elena Head Curtoni",
+      "nat": "ITA",
+      "pts": 45
+     },
+     {
       "name": "Wendy Head Holdener",
       "nat": "SUI",
       "pts": 43
@@ -1988,6 +2021,16 @@
       "pts": 40
      },
      {
+      "name": "Laura Head Pirovano",
+      "nat": "ITA",
+      "pts": 40
+     },
+     {
+      "name": "Breezy Atomic Johnson",
+      "nat": "USA",
+      "pts": 36
+     },
+     {
       "name": "Mina Fuerst Atomic Holtmann",
       "nat": "NOR",
       "pts": 35
@@ -1995,6 +2038,11 @@
      {
       "name": "Nina Rossignol O'Brien",
       "nat": "USA",
+      "pts": 33
+     },
+     {
+      "name": "Sofia Atomic Goggia",
+      "nat": "ITA",
       "pts": 33
      },
      {
@@ -2008,6 +2056,11 @@
       "pts": 32
      },
      {
+      "name": "Nicol Atomic Delago",
+      "nat": "ITA",
+      "pts": 32
+     },
+     {
       "name": "Eliane Head Christen",
       "nat": "SUI",
       "pts": 30
@@ -2016,51 +2069,6 @@
       "name": "Katharina Voelkl Huber",
       "nat": "AUT",
       "pts": 29
-     },
-     {
-      "name": "Cornelia Head Oehlund",
-      "nat": "SWE",
-      "pts": 25
-     },
-     {
-      "name": "Petra Rossignol Vlhova",
-      "nat": "SVK",
-      "pts": 23
-     },
-     {
-      "name": "Caitlin Rossignol McFarlane",
-      "nat": "FRA",
-      "pts": 23
-     },
-     {
-      "name": "Katie Rossignol Hensien",
-      "nat": "USA",
-      "pts": 23
-     },
-     {
-      "name": "Estelle Head Alphand",
-      "nat": "SWE",
-      "pts": 22
-     },
-     {
-      "name": "Charlotte Head Lingg",
-      "nat": "LIE",
-      "pts": 19
-     },
-     {
-      "name": "Elisabeth Rossignol Bocock",
-      "nat": "USA",
-      "pts": 18
-     },
-     {
-      "name": "Hilma Head Loevblom",
-      "nat": "SWE",
-      "pts": 16
-     },
-     {
-      "name": "Selina Rossignol Egloff",
-      "nat": "SUI",
-      "pts": 16
      }
     ],
     "SL": [
@@ -2263,6 +2271,158 @@
       "name": "Alice Rossignol Pazzaglia",
       "nat": "ITA",
       "pts": 4
+     }
+    ],
+    "DH": [
+     {
+      "name": "Nina Head Ortlieb",
+      "nat": "AUT",
+      "pts": 100
+     },
+     {
+      "name": "Romane Dynastar Miradoli",
+      "nat": "FRA",
+      "pts": 80
+     },
+     {
+      "name": "Ariane Head Raedler",
+      "nat": "AUT",
+      "pts": 60
+     },
+     {
+      "name": "Janine Kaestle Schmitt",
+      "nat": "SUI",
+      "pts": 50
+     },
+     {
+      "name": "Elena Head Curtoni",
+      "nat": "ITA",
+      "pts": 45
+     },
+     {
+      "name": "Laura Head Pirovano",
+      "nat": "ITA",
+      "pts": 40
+     },
+     {
+      "name": "Breezy Atomic Johnson",
+      "nat": "USA",
+      "pts": 36
+     },
+     {
+      "name": "Nicol Atomic Delago",
+      "nat": "ITA",
+      "pts": 32
+     },
+     {
+      "name": "Lauren Rossignol Macuga",
+      "nat": "USA",
+      "pts": 29
+     },
+     {
+      "name": "Corinne Head Suter",
+      "nat": "SUI",
+      "pts": 26
+     },
+     {
+      "name": "Sofia Atomic Goggia",
+      "nat": "ITA",
+      "pts": 24
+     },
+     {
+      "name": "Emma Head Aicher",
+      "nat": "GER",
+      "pts": 22
+     },
+     {
+      "name": "Kajsa Vickhoff Head Lie",
+      "nat": "NOR",
+      "pts": 20
+     },
+     {
+      "name": "Kira Rossignol Weidle-Winkelmann",
+      "nat": "GER",
+      "pts": 18
+     },
+     {
+      "name": "Cornelia Head Huetter",
+      "nat": "AUT",
+      "pts": 16
+     },
+     {
+      "name": "Allison Head Mollin",
+      "nat": "USA",
+      "pts": 15
+     },
+     {
+      "name": "Nadia Atomic Delago",
+      "nat": "ITA",
+      "pts": 14
+     },
+     {
+      "name": "Jacqueline Rossignol Wiles",
+      "nat": "USA",
+      "pts": 13
+     },
+     {
+      "name": "Marte Rossignol Monsen",
+      "nat": "NOR",
+      "pts": 12
+     },
+     {
+      "name": "Ester Head Ledecka",
+      "nat": "CZE",
+      "pts": 11
+     },
+     {
+      "name": "Alice Head Robinson",
+      "nat": "NZL",
+      "pts": 10
+     },
+     {
+      "name": "Ricarda Salomon Haaser",
+      "nat": "AUT",
+      "pts": 9
+     },
+     {
+      "name": "Stefanie Rossignol Grob",
+      "nat": "SUI",
+      "pts": 8
+     },
+     {
+      "name": "Nadine Head Fest",
+      "nat": "AUT",
+      "pts": 7
+     },
+     {
+      "name": "Delia Head Durrer",
+      "nat": "SUI",
+      "pts": 6
+     },
+     {
+      "name": "Roberta Salomon Melesi",
+      "nat": "ITA",
+      "pts": 5
+     },
+     {
+      "name": "Haley Atomic Cutler",
+      "nat": "USA",
+      "pts": 4
+     },
+     {
+      "name": "Isabella Atomic Wright",
+      "nat": "USA",
+      "pts": 3
+     },
+     {
+      "name": "Laura Atomic Gauche",
+      "nat": "FRA",
+      "pts": 2
+     },
+     {
+      "name": "Marta Head Bassino",
+      "nat": "ITA",
+      "pts": 1
      }
     ]
    },
@@ -5468,6 +5628,102 @@
     "AUT"
    ],
    [
+    "Nina Head Ortlieb",
+    "AUT"
+   ],
+   [
+    "Romane Dynastar Miradoli",
+    "FRA"
+   ],
+   [
+    "Ariane Head Raedler",
+    "AUT"
+   ],
+   [
+    "Janine Kaestle Schmitt",
+    "SUI"
+   ],
+   [
+    "Elena Head Curtoni",
+    "ITA"
+   ],
+   [
+    "Laura Head Pirovano",
+    "ITA"
+   ],
+   [
+    "Breezy Atomic Johnson",
+    "USA"
+   ],
+   [
+    "Nicol Atomic Delago",
+    "ITA"
+   ],
+   [
+    "Lauren Rossignol Macuga",
+    "USA"
+   ],
+   [
+    "Corinne Head Suter",
+    "SUI"
+   ],
+   [
+    "Kajsa Vickhoff Head Lie",
+    "NOR"
+   ],
+   [
+    "Cornelia Head Huetter",
+    "AUT"
+   ],
+   [
+    "Allison Head Mollin",
+    "USA"
+   ],
+   [
+    "Nadia Atomic Delago",
+    "ITA"
+   ],
+   [
+    "Jacqueline Rossignol Wiles",
+    "USA"
+   ],
+   [
+    "Marte Rossignol Monsen",
+    "NOR"
+   ],
+   [
+    "Ester Head Ledecka",
+    "CZE"
+   ],
+   [
+    "Ricarda Salomon Haaser",
+    "AUT"
+   ],
+   [
+    "Nadine Head Fest",
+    "AUT"
+   ],
+   [
+    "Delia Head Durrer",
+    "SUI"
+   ],
+   [
+    "Roberta Salomon Melesi",
+    "ITA"
+   ],
+   [
+    "Haley Atomic Cutler",
+    "USA"
+   ],
+   [
+    "Isabella Atomic Wright",
+    "USA"
+   ],
+   [
+    "Laura Atomic Gauche",
+    "FRA"
+   ],
+   [
     "Julia Scheib",
     "AUT"
    ],
@@ -7105,6 +7361,7 @@
   "M-DH-beaver-creek",
   "M-SG-beaver-creek",
   "M-GS-beaver-creek",
+  "W-DH-beaver-creek",
   "W-GS-copper-mountain-co",
   "W-SL-copper-mountain-co",
   "W-GS-tremblant",
@@ -7162,7 +7419,6 @@
   "W-SL-lillehammer",
   "W-GS-lillehammer",
   "M-SL-lillehammer",
-  "W-DH-beaver-creek",
   "W-SG-beaver-creek",
   "M-DH-bormio",
   "M-SG-bormio",
