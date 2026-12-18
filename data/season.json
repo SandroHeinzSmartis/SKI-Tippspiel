@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53:05.431Z",
+ "updated": "2026-12-18T19:06:06.282Z",
  "season": 2027,
  "races": [
   {
@@ -591,9 +591,17 @@
    "wm": false,
    "kind": "Men's Downhill",
    "venue": "M-DH-groeden",
-   "status": "scheduled",
-   "podium": null,
-   "podiumNat": null
+   "status": "done",
+   "podium": [
+    "Nils Head Alphand",
+    "Cameron Rossignol Alexander",
+    "Daniel Fischer Hemetsberger"
+   ],
+   "podiumNat": [
+    "FRA",
+    "CAN",
+    "AUT"
+   ]
   },
   {
    "id": "131605",
@@ -608,9 +616,17 @@
    "wm": false,
    "kind": "Women's Super G",
    "venue": "W-SG-st-moritz",
-   "status": "scheduled",
-   "podium": null,
-   "podiumNat": null
+   "status": "done",
+   "podium": [
+    "Ester Head Ledecka",
+    "Laura Atomic Gauche",
+    "Asja Salomon Zenere"
+   ],
+   "podiumNat": [
+    "CZE",
+    "FRA",
+    "ITA"
+   ]
   },
   {
    "id": "131606",
@@ -1012,6 +1028,23 @@
    "nation": "ITA",
    "date": "2027-01-19",
    "start": "2027-01-19T09:30:00.000Z",
+   "timeKnown": true,
+   "wm": false,
+   "kind": "Women's Giant Slalom",
+   "venue": "W-GS-kronplatz",
+   "status": "scheduled",
+   "podium": null,
+   "podiumNat": null
+  },
+  {
+   "id": "135937",
+   "raceid": "135937",
+   "gender": "W",
+   "disc": "GS",
+   "place": "Kronplatz",
+   "nation": "ITA",
+   "date": "2027-01-20",
+   "start": "2027-01-20T09:30:00.000Z",
    "timeKnown": true,
    "wm": false,
    "kind": "Women's Giant Slalom",
@@ -1934,17 +1967,27 @@
      {
       "name": "Emma Head Aicher",
       "nat": "GER",
-      "pts": 290
-     },
-     {
-      "name": "Cornelia Head Huetter",
-      "nat": "AUT",
-      "pts": 280
+      "pts": 314
      },
      {
       "name": "Sofia Atomic Goggia",
       "nat": "ITA",
-      "pts": 279
+      "pts": 308
+     },
+     {
+      "name": "Cornelia Head Huetter",
+      "nat": "AUT",
+      "pts": 298
+     },
+     {
+      "name": "Alice Head Robinson",
+      "nat": "NZL",
+      "pts": 259
+     },
+     {
+      "name": "Ester Head Ledecka",
+      "nat": "CZE",
+      "pts": 259
      },
      {
       "name": "Camille Head Rast",
@@ -1952,19 +1995,19 @@
       "pts": 254
      },
      {
+      "name": "Mikaela Atomic Shiffrin",
+      "nat": "USA",
+      "pts": 241
+     },
+     {
       "name": "Sara Head Hector",
       "nat": "SWE",
       "pts": 231
      },
      {
-      "name": "Mikaela Atomic Shiffrin",
-      "nat": "USA",
-      "pts": 231
-     },
-     {
-      "name": "Alice Head Robinson",
-      "nat": "NZL",
-      "pts": 219
+      "name": "Marta Head Bassino",
+      "nat": "ITA",
+      "pts": 211
      },
      {
       "name": "Paula Van Deer Moltzan",
@@ -1972,13 +2015,13 @@
       "pts": 204
      },
      {
-      "name": "Marta Head Bassino",
-      "nat": "ITA",
-      "pts": 185
-     },
-     {
       "name": "Head Hurt A J",
       "nat": "USA",
+      "pts": 189
+     },
+     {
+      "name": "Ariane Head Raedler",
+      "nat": "AUT",
       "pts": 181
      },
      {
@@ -1987,24 +2030,29 @@
       "pts": 174
      },
      {
-      "name": "Ester Head Ledecka",
-      "nat": "CZE",
-      "pts": 159
-     },
-     {
       "name": "Laura Head Pirovano",
       "nat": "ITA",
-      "pts": 157
+      "pts": 173
+     },
+     {
+      "name": "Jacqueline Rossignol Wiles",
+      "nat": "USA",
+      "pts": 172
+     },
+     {
+      "name": "Asja Salomon Zenere",
+      "nat": "ITA",
+      "pts": 166
      },
      {
       "name": "Corinne Head Suter",
       "nat": "SUI",
-      "pts": 140
+      "pts": 162
      },
      {
       "name": "Lauren Rossignol Macuga",
       "nat": "USA",
-      "pts": 139
+      "pts": 159
      },
      {
       "name": "Anna Head Swenn Larsson",
@@ -2012,29 +2060,19 @@
       "pts": 137
      },
      {
-      "name": "Ariane Head Raedler",
-      "nat": "AUT",
-      "pts": 136
-     },
-     {
-      "name": "Jacqueline Rossignol Wiles",
-      "nat": "USA",
-      "pts": 122
-     },
-     {
       "name": "Ricarda Salomon Haaser",
       "nat": "AUT",
-      "pts": 113
+      "pts": 117
+     },
+     {
+      "name": "Kajsa Vickhoff Head Lie",
+      "nat": "NOR",
+      "pts": 117
      },
      {
       "name": "Katharina Voelkl Truppe",
       "nat": "AUT",
       "pts": 110
-     },
-     {
-      "name": "Asja Salomon Zenere",
-      "nat": "ITA",
-      "pts": 106
      },
      {
       "name": "Hanna Rossignol Aronsson Elfman",
@@ -2047,19 +2085,19 @@
       "pts": 97
      },
      {
+      "name": "Kira Rossignol Weidle-Winkelmann",
+      "nat": "GER",
+      "pts": 95
+     },
+     {
       "name": "Marion Atomic Chevrier",
       "nat": "FRA",
       "pts": 86
      },
      {
-      "name": "Kajsa Vickhoff Head Lie",
-      "nat": "NOR",
-      "pts": 85
-     },
-     {
-      "name": "Kira Rossignol Weidle-Winkelmann",
-      "nat": "GER",
-      "pts": 83
+      "name": "Laura Atomic Gauche",
+      "nat": "FRA",
+      "pts": 82
      },
      {
       "name": "Allison Head Mollin",
@@ -2067,9 +2105,19 @@
       "pts": 80
      },
      {
+      "name": "Elena Head Curtoni",
+      "nat": "ITA",
+      "pts": 79
+     },
+     {
       "name": "Stefanie Rossignol Grob",
       "nat": "SUI",
-      "pts": 71
+      "pts": 78
+     },
+     {
+      "name": "Breezy Atomic Johnson",
+      "nat": "USA",
+      "pts": 70
      },
      {
       "name": "Marie Rossignol Lamure",
@@ -2082,6 +2130,11 @@
       "pts": 64
      },
      {
+      "name": "Roberta Salomon Melesi",
+      "nat": "ITA",
+      "pts": 63
+     },
+     {
       "name": "Neja Rossignol Dvornik",
       "nat": "SLO",
       "pts": 57
@@ -2092,9 +2145,9 @@
       "pts": 57
      },
      {
-      "name": "Breezy Atomic Johnson",
-      "nat": "USA",
-      "pts": 57
+      "name": "Nicol Atomic Delago",
+      "nat": "ITA",
+      "pts": 56
      },
      {
       "name": "Franziska Atomic Gritsch",
@@ -2102,29 +2155,9 @@
       "pts": 55
      },
      {
-      "name": "Lena Head Duerr",
-      "nat": "GER",
-      "pts": 53
-     },
-     {
-      "name": "Maryna Atomic Gasienica-Daniel",
-      "nat": "POL",
-      "pts": 51
-     },
-     {
-      "name": "Nicol Atomic Delago",
-      "nat": "ITA",
-      "pts": 50
-     },
-     {
-      "name": "Roberta Salomon Melesi",
-      "nat": "ITA",
-      "pts": 48
-     },
-     {
       "name": "Nina Head Ortlieb",
       "nat": "AUT",
-      "pts": 44
+      "pts": 55
      }
     ],
     "SL": [
@@ -2510,142 +2543,152 @@
      {
       "name": "Sofia Atomic Goggia",
       "nat": "ITA",
-      "pts": 160
+      "pts": 189
      },
      {
       "name": "Marta Head Bassino",
       "nat": "ITA",
-      "pts": 116
+      "pts": 142
      },
      {
       "name": "Lauren Rossignol Macuga",
       "nat": "USA",
-      "pts": 106
+      "pts": 126
      },
      {
-      "name": "Corinne Head Suter",
-      "nat": "SUI",
-      "pts": 80
-     },
-     {
-      "name": "Cornelia Head Huetter",
-      "nat": "AUT",
-      "pts": 80
+      "name": "Ester Head Ledecka",
+      "nat": "CZE",
+      "pts": 119
      },
      {
       "name": "Alice Head Robinson",
       "nat": "NZL",
-      "pts": 74
-     },
-     {
-      "name": "Laura Head Pirovano",
-      "nat": "ITA",
-      "pts": 72
-     },
-     {
-      "name": "Ariane Head Raedler",
-      "nat": "AUT",
-      "pts": 60
+      "pts": 114
      },
      {
       "name": "Jacqueline Rossignol Wiles",
       "nat": "USA",
-      "pts": 60
+      "pts": 110
      },
      {
-      "name": "Head Hurt A J",
-      "nat": "USA",
-      "pts": 58
-     },
-     {
-      "name": "Mikaela Atomic Shiffrin",
-      "nat": "USA",
-      "pts": 55
-     },
-     {
-      "name": "Kajsa Vickhoff Head Lie",
-      "nat": "NOR",
-      "pts": 54
-     },
-     {
-      "name": "Ricarda Salomon Haaser",
+      "name": "Ariane Head Raedler",
       "nat": "AUT",
-      "pts": 54
+      "pts": 105
      },
      {
-      "name": "Stefanie Rossignol Grob",
+      "name": "Corinne Head Suter",
       "nat": "SUI",
-      "pts": 50
-     },
-     {
-      "name": "Roberta Salomon Melesi",
-      "nat": "ITA",
-      "pts": 48
+      "pts": 102
      },
      {
       "name": "Asja Salomon Zenere",
       "nat": "ITA",
-      "pts": 40
+      "pts": 100
+     },
+     {
+      "name": "Cornelia Head Huetter",
+      "nat": "AUT",
+      "pts": 98
+     },
+     {
+      "name": "Laura Head Pirovano",
+      "nat": "ITA",
+      "pts": 88
+     },
+     {
+      "name": "Kajsa Vickhoff Head Lie",
+      "nat": "NOR",
+      "pts": 86
+     },
+     {
+      "name": "Laura Atomic Gauche",
+      "nat": "FRA",
+      "pts": 82
+     },
+     {
+      "name": "Head Hurt A J",
+      "nat": "USA",
+      "pts": 66
+     },
+     {
+      "name": "Mikaela Atomic Shiffrin",
+      "nat": "USA",
+      "pts": 65
+     },
+     {
+      "name": "Roberta Salomon Melesi",
+      "nat": "ITA",
+      "pts": 63
+     },
+     {
+      "name": "Elena Head Curtoni",
+      "nat": "ITA",
+      "pts": 60
+     },
+     {
+      "name": "Ricarda Salomon Haaser",
+      "nat": "AUT",
+      "pts": 58
+     },
+     {
+      "name": "Stefanie Rossignol Grob",
+      "nat": "SUI",
+      "pts": 57
      },
      {
       "name": "Breezy Atomic Johnson",
       "nat": "USA",
-      "pts": 32
+      "pts": 45
      },
      {
       "name": "Keely Head Cashman",
       "nat": "USA",
+      "pts": 44
+     },
+     {
+      "name": "Kira Rossignol Weidle-Winkelmann",
+      "nat": "GER",
+      "pts": 35
+     },
+     {
+      "name": "Nadine Head Fest",
+      "nat": "AUT",
       "pts": 30
      },
      {
       "name": "Stephanie Head Brunner",
       "nat": "AUT",
-      "pts": 28
-     },
-     {
-      "name": "Nadine Head Fest",
-      "nat": "AUT",
-      "pts": 25
-     },
-     {
-      "name": "Elena Head Curtoni",
-      "nat": "ITA",
-      "pts": 24
-     },
-     {
-      "name": "Kira Rossignol Weidle-Winkelmann",
-      "nat": "GER",
-      "pts": 23
-     },
-     {
-      "name": "Ester Head Ledecka",
-      "nat": "CZE",
-      "pts": 19
-     },
-     {
-      "name": "Nicol Atomic Delago",
-      "nat": "ITA",
-      "pts": 15
+      "pts": 29
      },
      {
       "name": "Jasmina Stoeckli Suter",
       "nat": "SUI",
-      "pts": 15
+      "pts": 24
+     },
+     {
+      "name": "Emma Head Aicher",
+      "nat": "GER",
+      "pts": 24
+     },
+     {
+      "name": "Nicol Atomic Delago",
+      "nat": "ITA",
+      "pts": 21
+     },
+     {
+      "name": "Nina Head Ortlieb",
+      "nat": "AUT",
+      "pts": 21
      },
      {
       "name": "Magdalena Head Egger",
       "nat": "AUT",
-      "pts": 12
+      "pts": 15
      },
      {
       "name": "Teresa Head Runggaldier",
       "nat": "ITA",
       "pts": 11
-     },
-     {
-      "name": "Nina Head Ortlieb",
-      "nat": "AUT",
-      "pts": 10
      },
      {
       "name": "Marte Rossignol Monsen",
@@ -2660,12 +2703,7 @@
      {
       "name": "Sara Rossignol Allemand",
       "nat": "ITA",
-      "pts": 3
-     },
-     {
-      "name": "Laura Atomic Gauche",
-      "nat": "FRA",
-      "pts": 2
+      "pts": 5
      },
      {
       "name": "Priska Kaestle Ming-Nufer",
@@ -2886,17 +2924,17 @@
      {
       "name": "Marco Stoeckli Odermatt",
       "nat": "SUI",
-      "pts": 552
+      "pts": 578
      },
      {
       "name": "Marco Atomic Schwarz",
       "nat": "AUT",
-      "pts": 335
+      "pts": 345
      },
      {
       "name": "Raphael Atomic Haaser",
       "nat": "AUT",
-      "pts": 327
+      "pts": 342
      },
      {
       "name": "Loic Rossignol Meillard",
@@ -2906,12 +2944,22 @@
      {
       "name": "Mattia Rossignol Casse",
       "nat": "ITA",
-      "pts": 226
+      "pts": 258
      },
      {
       "name": "Vincent Head Kriechmayr",
       "nat": "AUT",
-      "pts": 200
+      "pts": 224
+     },
+     {
+      "name": "Dominik Nordica Paris",
+      "nat": "ITA",
+      "pts": 209
+     },
+     {
+      "name": "Franjo Head von Allmen",
+      "nat": "SUI",
+      "pts": 199
      },
      {
       "name": "Stefan Fischer Brennsteiner",
@@ -2919,14 +2967,19 @@
       "pts": 190
      },
      {
-      "name": "Franjo Head von Allmen",
+      "name": "Stefan Fischer Rogentin",
       "nat": "SUI",
-      "pts": 179
+      "pts": 186
      },
      {
-      "name": "Dominik Nordica Paris",
-      "nat": "ITA",
-      "pts": 173
+      "name": "Daniel Fischer Hemetsberger",
+      "nat": "AUT",
+      "pts": 168
+     },
+     {
+      "name": "Alexis Stoeckli Monney",
+      "nat": "SUI",
+      "pts": 166
      },
      {
       "name": "River Rossignol Radamus",
@@ -2934,19 +2987,29 @@
       "pts": 155
      },
      {
+      "name": "Ryan Head Cochran-Siegle",
+      "nat": "USA",
+      "pts": 154
+     },
+     {
       "name": "Alex Atomic Vinatzer",
       "nat": "ITA",
       "pts": 151
      },
      {
+      "name": "Cameron Rossignol Alexander",
+      "nat": "CAN",
+      "pts": 150
+     },
+     {
+      "name": "Cyprien Rossignol Sarrazin",
+      "nat": "FRA",
+      "pts": 148
+     },
+     {
       "name": "Jan Kaestle Zabystran",
       "nat": "CZE",
       "pts": 147
-     },
-     {
-      "name": "Stefan Fischer Rogentin",
-      "nat": "SUI",
-      "pts": 146
      },
      {
       "name": "Guglielmo Head Bosca",
@@ -2957,16 +3020,6 @@
       "name": "Anton Head Grammel",
       "nat": "GER",
       "pts": 138
-     },
-     {
-      "name": "Ryan Head Cochran-Siegle",
-      "nat": "USA",
-      "pts": 138
-     },
-     {
-      "name": "Alexis Stoeckli Monney",
-      "nat": "SUI",
-      "pts": 137
      },
      {
       "name": "Atle Lie Head McGrath",
@@ -2994,19 +3047,24 @@
       "pts": 123
      },
      {
+      "name": "Nils Salomon Allegre",
+      "nat": "FRA",
+      "pts": 123
+     },
+     {
+      "name": "Adrian Smiseth Atomic Sejersted",
+      "nat": "NOR",
+      "pts": 121
+     },
+     {
       "name": "Fabian Van Deer Ax Swartz",
       "nat": "SWE",
       "pts": 119
      },
      {
-      "name": "Adrian Smiseth Atomic Sejersted",
-      "nat": "NOR",
-      "pts": 109
-     },
-     {
-      "name": "Daniel Fischer Hemetsberger",
-      "nat": "AUT",
-      "pts": 108
+      "name": "Nils Head Alphand",
+      "nat": "FRA",
+      "pts": 119
      },
      {
       "name": "Henrik Head Kristoffersen",
@@ -3014,23 +3072,18 @@
       "pts": 106
      },
      {
-      "name": "Nils Salomon Allegre",
-      "nat": "FRA",
-      "pts": 105
-     },
-     {
       "name": "Clement Dynastar Noel",
       "nat": "FRA",
       "pts": 104
      },
      {
-      "name": "Cyprien Rossignol Sarrazin",
-      "nat": "FRA",
-      "pts": 103
-     },
-     {
       "name": "Fabian Fischer Gratz",
       "nat": "GER",
+      "pts": 100
+     },
+     {
+      "name": "Miha Atomic Hrobat",
+      "nat": "SLO",
       "pts": 100
      },
      {
@@ -3062,21 +3115,6 @@
       "name": "Leo Rossignol Anguenot",
       "nat": "FRA",
       "pts": 85
-     },
-     {
-      "name": "Tanguy Atomic Nef",
-      "nat": "SUI",
-      "pts": 82
-     },
-     {
-      "name": "Thibaut Dynastar Favrot",
-      "nat": "FRA",
-      "pts": 76
-     },
-     {
-      "name": "Cameron Rossignol Alexander",
-      "nat": "CAN",
-      "pts": 70
      }
     ],
     "SL": [
@@ -3482,56 +3520,86 @@
      {
       "name": "Marco Stoeckli Odermatt",
       "nat": "SUI",
-      "pts": 180
+      "pts": 206
      },
      {
       "name": "Dominik Nordica Paris",
       "nat": "ITA",
-      "pts": 113
-     },
-     {
-      "name": "Marco Atomic Schwarz",
-      "nat": "AUT",
-      "pts": 82
-     },
-     {
-      "name": "Vincent Head Kriechmayr",
-      "nat": "AUT",
-      "pts": 82
-     },
-     {
-      "name": "Stefan Fischer Rogentin",
-      "nat": "SUI",
-      "pts": 68
-     },
-     {
-      "name": "Mattia Rossignol Casse",
-      "nat": "ITA",
-      "pts": 66
-     },
-     {
-      "name": "Franjo Head von Allmen",
-      "nat": "SUI",
-      "pts": 65
-     },
-     {
-      "name": "Nils Salomon Allegre",
-      "nat": "FRA",
-      "pts": 61
+      "pts": 149
      },
      {
       "name": "Cameron Rossignol Alexander",
       "nat": "CAN",
-      "pts": 56
+      "pts": 136
      },
      {
-      "name": "Ryan Head Cochran-Siegle",
-      "nat": "USA",
-      "pts": 55
+      "name": "Nils Head Alphand",
+      "nat": "FRA",
+      "pts": 118
+     },
+     {
+      "name": "Stefan Fischer Rogentin",
+      "nat": "SUI",
+      "pts": 108
+     },
+     {
+      "name": "Vincent Head Kriechmayr",
+      "nat": "AUT",
+      "pts": 106
+     },
+     {
+      "name": "Daniel Fischer Hemetsberger",
+      "nat": "AUT",
+      "pts": 100
+     },
+     {
+      "name": "Mattia Rossignol Casse",
+      "nat": "ITA",
+      "pts": 98
+     },
+     {
+      "name": "Marco Atomic Schwarz",
+      "nat": "AUT",
+      "pts": 92
+     },
+     {
+      "name": "Miha Atomic Hrobat",
+      "nat": "SLO",
+      "pts": 86
+     },
+     {
+      "name": "Franjo Head von Allmen",
+      "nat": "SUI",
+      "pts": 85
      },
      {
       "name": "Alexis Stoeckli Monney",
       "nat": "SUI",
+      "pts": 83
+     },
+     {
+      "name": "Nils Salomon Allegre",
+      "nat": "FRA",
+      "pts": 79
+     },
+     {
+      "name": "Ryan Head Cochran-Siegle",
+      "nat": "USA",
+      "pts": 71
+     },
+     {
+      "name": "Florian Atomic Schieder",
+      "nat": "ITA",
+      "pts": 68
+     },
+     {
+      "name": "Raphael Atomic Haaser",
+      "nat": "AUT",
+      "pts": 55
+     },
+     {
+      "name": "Cyprien Rossignol Sarrazin",
+      "nat": "FRA",
       "pts": 54
      },
      {
@@ -3540,18 +3608,8 @@
       "pts": 50
      },
      {
-      "name": "Florian Atomic Schieder",
-      "nat": "ITA",
-      "pts": 46
-     },
-     {
-      "name": "Raphael Atomic Haaser",
-      "nat": "AUT",
-      "pts": 40
-     },
-     {
-      "name": "Daniel Fischer Hemetsberger",
-      "nat": "AUT",
+      "name": "Maxence Rossignol Muzaton",
+      "nat": "FRA",
       "pts": 40
      },
      {
@@ -3560,14 +3618,9 @@
       "pts": 38
      },
      {
-      "name": "Miha Atomic Hrobat",
-      "nat": "SLO",
-      "pts": 36
-     },
-     {
       "name": "Blaise Atomic Giezendanner",
       "nat": "FRA",
-      "pts": 33
+      "pts": 37
      },
      {
       "name": "Sandro Atomic Manser",
@@ -3575,34 +3628,34 @@
       "pts": 28
      },
      {
-      "name": "Maxence Rossignol Muzaton",
-      "nat": "FRA",
-      "pts": 26
+      "name": "Stefan Head Eichberger",
+      "nat": "AUT",
+      "pts": 27
      },
      {
       "name": "Lars Stoeckli Roesti",
       "nat": "SUI",
-      "pts": 23
+      "pts": 26
+     },
+     {
+      "name": "Benjamin Jacques Rossignol Alliod",
+      "nat": "ITA",
+      "pts": 26
+     },
+     {
+      "name": "Adrian Smiseth Atomic Sejersted",
+      "nat": "NOR",
+      "pts": 24
      },
      {
       "name": "Luis Rossignol Vogt",
       "nat": "GER",
-      "pts": 19
+      "pts": 20
      },
      {
       "name": "Jan Kaestle Zabystran",
       "nat": "CZE",
       "pts": 18
-     },
-     {
-      "name": "Nils Head Alphand",
-      "nat": "FRA",
-      "pts": 18
-     },
-     {
-      "name": "Stefan Head Eichberger",
-      "nat": "AUT",
-      "pts": 16
      },
      {
       "name": "Simon Head Jocher",
@@ -3615,19 +3668,14 @@
       "pts": 14
      },
      {
-      "name": "Marco Head Abbruzzese",
-      "nat": "ITA",
+      "name": "Stefan Head Babinsky",
+      "nat": "AUT",
       "pts": 14
      },
      {
-      "name": "Benjamin Jacques Rossignol Alliod",
+      "name": "Marco Head Abbruzzese",
       "nat": "ITA",
-      "pts": 13
-     },
-     {
-      "name": "Adrian Smiseth Atomic Sejersted",
-      "nat": "NOR",
-      "pts": 12
+      "pts": 14
      },
      {
       "name": "Brodie Atomic Seger",
@@ -3640,39 +3688,34 @@
       "pts": 9
      },
      {
+      "name": "James Head Crawford",
+      "nat": "CAN",
+      "pts": 9
+     },
+     {
       "name": "Vincent Salomon Wieser",
       "nat": "AUT",
       "pts": 9
      },
      {
-      "name": "Cyprien Rossignol Sarrazin",
-      "nat": "FRA",
+      "name": "Martin Rossignol Cater",
+      "nat": "SLO",
       "pts": 9
      },
      {
-      "name": "Stefan Head Babinsky",
-      "nat": "AUT",
-      "pts": 7
+      "name": "Justin Kaestle Murisier",
+      "nat": "SUI",
+      "pts": 8
      },
      {
-      "name": "James Head Crawford",
-      "nat": "CAN",
-      "pts": 7
+      "name": "Christof Head Innerhofer",
+      "nat": "ITA",
+      "pts": 6
      },
      {
-      "name": "Alban Rossignol Elezi Cannaferina",
-      "nat": "FRA",
-      "pts": 4
-     },
-     {
-      "name": "Felix Rossignol Roesle",
-      "nat": "GER",
-      "pts": 3
-     },
-     {
-      "name": "Juhan Nordica Luik",
-      "nat": "EST",
-      "pts": 1
+      "name": "Kyle Stoeckli Negomir",
+      "nat": "USA",
+      "pts": 5
      }
     ]
    }
@@ -7117,6 +7160,14 @@
     "SUI"
    ],
    [
+    "Martin Rossignol Cater",
+    "SLO"
+   ],
+   [
+    "Justin Kaestle Murisier",
+    "SUI"
+   ],
+   [
     "Marco Odermatt",
     "SUI"
    ],
@@ -7774,13 +7825,13 @@
   "M-SL-val-d-isere",
   "M-DH-val-gardena-groeden-sudtirol",
   "M-SG-groeden",
+  "M-DH-groeden",
   "W-SG-st-moritz",
   "W-GS-copper-mountain-co",
   "W-SL-copper-mountain-co",
   "W-GS-tremblant",
   "W-DH-st-moritz",
   "W-SL-courchevel",
-  "M-DH-groeden",
   "W-DH-val-d-isere",
   "W-SG-val-d-isere",
   "M-GS-alta-badia",
