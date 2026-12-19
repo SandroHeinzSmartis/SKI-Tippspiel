@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:12:46.300Z",
+ "updated": "2026-12-19T21:26:56.581Z",
  "season": 2027,
  "races": [
   {
@@ -666,9 +666,17 @@
    "wm": false,
    "kind": "Men's Giant Slalom",
    "venue": "M-GS-alta-badia",
-   "status": "scheduled",
-   "podium": null,
-   "podiumNat": null
+   "status": "done",
+   "podium": [
+    "Marco Atomic Schwarz",
+    "Atle Lie Head McGrath",
+    "Marco Stoeckli Odermatt"
+   ],
+   "podiumNat": [
+    "AUT",
+    "NOR",
+    "SUI"
+   ]
   },
   {
    "id": "131714",
@@ -2740,107 +2748,122 @@
      {
       "name": "Lucas Atomic Pinheiro Braathen",
       "nat": "BRA",
-      "pts": 380
+      "pts": 416
      },
      {
       "name": "Marco Stoeckli Odermatt",
       "nat": "SUI",
-      "pts": 232
+      "pts": 292
      },
      {
       "name": "Loic Rossignol Meillard",
       "nat": "SUI",
-      "pts": 229
+      "pts": 274
      },
      {
       "name": "Stefan Fischer Brennsteiner",
       "nat": "AUT",
-      "pts": 190
-     },
-     {
-      "name": "Raphael Atomic Haaser",
-      "nat": "AUT",
-      "pts": 151
-     },
-     {
-      "name": "River Rossignol Radamus",
-      "nat": "USA",
-      "pts": 141
-     },
-     {
-      "name": "Anton Head Grammel",
-      "nat": "GER",
-      "pts": 138
+      "pts": 240
      },
      {
       "name": "Marco Atomic Schwarz",
       "nat": "AUT",
-      "pts": 101
+      "pts": 201
+     },
+     {
+      "name": "Raphael Atomic Haaser",
+      "nat": "AUT",
+      "pts": 177
+     },
+     {
+      "name": "River Rossignol Radamus",
+      "nat": "USA",
+      "pts": 173
+     },
+     {
+      "name": "Anton Head Grammel",
+      "nat": "GER",
+      "pts": 156
+     },
+     {
+      "name": "Atle Lie Head McGrath",
+      "nat": "NOR",
+      "pts": 133
      },
      {
       "name": "Fabian Fischer Gratz",
       "nat": "GER",
-      "pts": 100
+      "pts": 129
      },
      {
       "name": "Alex Atomic Vinatzer",
       "nat": "ITA",
-      "pts": 92
+      "pts": 108
      },
      {
       "name": "Leo Rossignol Anguenot",
       "nat": "FRA",
-      "pts": 85
+      "pts": 105
+     },
+     {
+      "name": "Henrik Head Kristoffersen",
+      "nat": "NOR",
+      "pts": 98
      },
      {
       "name": "Joshua Atomic Sturm",
       "nat": "AUT",
-      "pts": 82
+      "pts": 94
      },
      {
       "name": "Thibaut Dynastar Favrot",
       "nat": "FRA",
+      "pts": 87
+     },
+     {
+      "name": "Zan Nordica Kranjec",
+      "nat": "SLO",
       "pts": 76
      },
      {
       "name": "Alexander Head Schmid",
       "nat": "GER",
-      "pts": 62
-     },
-     {
-      "name": "Henrik Head Kristoffersen",
-      "nat": "NOR",
-      "pts": 58
-     },
-     {
-      "name": "Flavio Head Vitale",
-      "nat": "FRA",
-      "pts": 56
+      "pts": 70
      },
      {
       "name": "Thomas Stoeckli Tumler",
       "nat": "SUI",
-      "pts": 55
-     },
-     {
-      "name": "Zan Nordica Kranjec",
-      "nat": "SLO",
-      "pts": 54
+      "pts": 70
      },
      {
       "name": "Alban Rossignol Elezi Cannaferina",
       "nat": "FRA",
-      "pts": 54
+      "pts": 63
      },
      {
-      "name": "Atle Lie Head McGrath",
-      "nat": "NOR",
-      "pts": 53
+      "name": "Flavio Head Vitale",
+      "nat": "FRA",
+      "pts": 62
+     },
+     {
+      "name": "Sam Voelkl Maes",
+      "nat": "BEL",
+      "pts": 57
      },
      {
       "name": "William Rossignol Hansson",
       "nat": "SWE",
-      "pts": 52
+      "pts": 56
+     },
+     {
+      "name": "Luca Fischer Aerni",
+      "nat": "SUI",
+      "pts": 54
+     },
+     {
+      "name": "Filip Nordica Zubcic",
+      "nat": "CRO",
+      "pts": 50
      },
      {
       "name": "Eirik Hystad Van Deer Solberg",
@@ -2848,29 +2871,14 @@
       "pts": 44
      },
      {
-      "name": "Sam Voelkl Maes",
-      "nat": "BEL",
-      "pts": 43
-     },
-     {
-      "name": "Luca Fischer Aerni",
-      "nat": "SUI",
-      "pts": 41
-     },
-     {
-      "name": "Filip Nordica Zubcic",
-      "nat": "CRO",
-      "pts": 40
+      "name": "Jonas Voelkl Stockinger",
+      "nat": "GER",
+      "pts": 36
      },
      {
       "name": "Lukas Head Feurstein",
       "nat": "AUT",
-      "pts": 30
-     },
-     {
-      "name": "Jonas Voelkl Stockinger",
-      "nat": "GER",
-      "pts": 29
+      "pts": 33
      },
      {
       "name": "Freddy Dynastar Carrick-Smith",
@@ -2883,18 +2891,23 @@
       "pts": 26
      },
      {
+      "name": "Alexander Rossignol Steen Olsen",
+      "nat": "NOR",
+      "pts": 24
+     },
+     {
       "name": "Diego Rossignol Orecchioni",
       "nat": "FRA",
       "pts": 23
      },
      {
-      "name": "Rasmus Atomic Bakkevig",
-      "nat": "NOR",
-      "pts": 18
-     },
-     {
       "name": "Loevan Head Parand",
       "nat": "FRA",
+      "pts": 20
+     },
+     {
+      "name": "Rasmus Atomic Bakkevig",
+      "nat": "NOR",
       "pts": 18
      },
      {
@@ -2908,14 +2921,14 @@
       "pts": 13
      },
      {
+      "name": "Joan Van Deer Verdu",
+      "nat": "AND",
+      "pts": 12
+     },
+     {
       "name": "Timon Van Deer Haugan",
       "nat": "NOR",
       "pts": 10
-     },
-     {
-      "name": "Joan Van Deer Verdu",
-      "nat": "AND",
-      "pts": 7
      },
      {
       "name": "Giovanni Rossignol Franzoni",
@@ -2931,38 +2944,33 @@
       "name": "Fadri Fischer Janutin",
       "nat": "SUI",
       "pts": 6
-     },
-     {
-      "name": "Hans Van Deer Grahl-Madsen",
-      "nat": "NOR",
-      "pts": 5
      }
     ],
     "OVR": [
      {
-      "name": "Lucas Atomic Pinheiro Braathen",
-      "nat": "BRA",
-      "pts": 580
-     },
-     {
       "name": "Marco Stoeckli Odermatt",
       "nat": "SUI",
-      "pts": 578
+      "pts": 638
+     },
+     {
+      "name": "Lucas Atomic Pinheiro Braathen",
+      "nat": "BRA",
+      "pts": 616
      },
      {
       "name": "Marco Atomic Schwarz",
       "nat": "AUT",
-      "pts": 345
+      "pts": 445
      },
      {
       "name": "Raphael Atomic Haaser",
       "nat": "AUT",
-      "pts": 342
+      "pts": 368
      },
      {
       "name": "Loic Rossignol Meillard",
       "nat": "SUI",
-      "pts": 300
+      "pts": 345
      },
      {
       "name": "Mattia Rossignol Casse",
@@ -2970,9 +2978,19 @@
       "pts": 258
      },
      {
+      "name": "Stefan Fischer Brennsteiner",
+      "nat": "AUT",
+      "pts": 240
+     },
+     {
       "name": "Vincent Head Kriechmayr",
       "nat": "AUT",
       "pts": 224
+     },
+     {
+      "name": "Atle Lie Head McGrath",
+      "nat": "NOR",
+      "pts": 214
      },
      {
       "name": "Dominik Nordica Paris",
@@ -2985,9 +3003,9 @@
       "pts": 199
      },
      {
-      "name": "Stefan Fischer Brennsteiner",
-      "nat": "AUT",
-      "pts": 190
+      "name": "River Rossignol Radamus",
+      "nat": "USA",
+      "pts": 187
      },
      {
       "name": "Stefan Fischer Rogentin",
@@ -3000,24 +3018,24 @@
       "pts": 168
      },
      {
+      "name": "Alex Atomic Vinatzer",
+      "nat": "ITA",
+      "pts": 167
+     },
+     {
       "name": "Alexis Stoeckli Monney",
       "nat": "SUI",
       "pts": 166
      },
      {
-      "name": "River Rossignol Radamus",
-      "nat": "USA",
-      "pts": 155
+      "name": "Anton Head Grammel",
+      "nat": "GER",
+      "pts": 156
      },
      {
       "name": "Ryan Head Cochran-Siegle",
       "nat": "USA",
       "pts": 154
-     },
-     {
-      "name": "Alex Atomic Vinatzer",
-      "nat": "ITA",
-      "pts": 151
      },
      {
       "name": "Cameron Rossignol Alexander",
@@ -3035,19 +3053,19 @@
       "pts": 147
      },
      {
-      "name": "Guglielmo Head Bosca",
-      "nat": "ITA",
+      "name": "Henrik Head Kristoffersen",
+      "nat": "NOR",
+      "pts": 146
+     },
+     {
+      "name": "Joshua Atomic Sturm",
+      "nat": "AUT",
       "pts": 140
      },
      {
-      "name": "Anton Head Grammel",
-      "nat": "GER",
-      "pts": 138
-     },
-     {
-      "name": "Atle Lie Head McGrath",
-      "nat": "NOR",
-      "pts": 134
+      "name": "Guglielmo Head Bosca",
+      "nat": "ITA",
+      "pts": 140
      },
      {
       "name": "Fredrik Atomic Moeller",
@@ -3055,9 +3073,9 @@
       "pts": 132
      },
      {
-      "name": "Joshua Atomic Sturm",
-      "nat": "AUT",
-      "pts": 128
+      "name": "Fabian Fischer Gratz",
+      "nat": "GER",
+      "pts": 129
      },
      {
       "name": "Eirik Hystad Van Deer Solberg",
@@ -3090,9 +3108,9 @@
       "pts": 119
      },
      {
-      "name": "Henrik Head Kristoffersen",
-      "nat": "NOR",
-      "pts": 106
+      "name": "Leo Rossignol Anguenot",
+      "nat": "FRA",
+      "pts": 105
      },
      {
       "name": "Clement Dynastar Noel",
@@ -3100,24 +3118,19 @@
       "pts": 104
      },
      {
-      "name": "Fabian Fischer Gratz",
-      "nat": "GER",
-      "pts": 100
-     },
-     {
       "name": "Miha Atomic Hrobat",
       "nat": "SLO",
       "pts": 100
      },
      {
+      "name": "Lukas Head Feurstein",
+      "nat": "AUT",
+      "pts": 99
+     },
+     {
       "name": "Eduard Fischer Hallberg",
       "nat": "FIN",
       "pts": 97
-     },
-     {
-      "name": "Lukas Head Feurstein",
-      "nat": "AUT",
-      "pts": 96
      },
      {
       "name": "Antoine Dynastar Azzolin",
@@ -3133,11 +3146,6 @@
       "name": "Armand Head Marchant",
       "nat": "BEL",
       "pts": 90
-     },
-     {
-      "name": "Leo Rossignol Anguenot",
-      "nat": "FRA",
-      "pts": 85
      }
     ],
     "SL": [
@@ -7207,6 +7215,14 @@
     "SUI"
    ],
    [
+    "Alexander Rossignol Steen Olsen",
+    "NOR"
+   ],
+   [
+    "Giovanni Rossignol Borsotti",
+    "ITA"
+   ],
+   [
     "Marco Odermatt",
     "SUI"
    ],
@@ -7867,6 +7883,7 @@
   "M-DH-groeden",
   "W-SG-st-moritz",
   "W-GS-st-moritz",
+  "M-GS-alta-badia",
   "W-GS-copper-mountain-co",
   "W-SL-copper-mountain-co",
   "W-GS-tremblant",
@@ -7874,7 +7891,6 @@
   "W-SL-courchevel",
   "W-DH-val-d-isere",
   "W-SG-val-d-isere",
-  "M-GS-alta-badia",
   "M-SL-alta-badia",
   "M-SG-livigno",
   "W-GS-semmering",
