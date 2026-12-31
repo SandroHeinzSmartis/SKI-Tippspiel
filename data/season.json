@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:35:48.887Z",
+ "updated": "2026-12-31T18:05:10.813Z",
  "season": 2027,
  "races": [
   {
@@ -1524,8 +1524,8 @@
    "place": "Saalbach",
    "nation": "AUT",
    "date": "2027-02-26",
-   "start": "2027-02-26T09:00:00.000Z",
-   "timeKnown": false,
+   "start": "2027-02-26T10:30:00.000Z",
+   "timeKnown": true,
    "wm": false,
    "kind": "Men's Downhill",
    "venue": "M-DH-saalbach",
